@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>My Portfolio | Contact</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="site-header"><nav class="navbar container" aria-label="Main navigation">
+  <a class="brand" href="index.html">My<span>Portfolio</span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="resume.html">Resume</a></li><li><a href="biodata.html">Bio-data</a></li><li><a class="active" href="contact.html">Contact</a></li></ul>
+</nav></header>
+<main class="container page-content">
+  <div class="page-title"><p class="eyebrow">LET'S CONNECT</p><h1>Contact Me</h1><p class="muted">Have a question or opportunity? Send a message.</p></div>
+  <div class="contact-layout">
+    <section class="card content-card"><h2 class="section-title">Contact Information</h2><div class="contact-block"><span>Email</span><strong>shreyas9030696181@gmail.com</strong></div><div class="contact-block"><span>Phone</span><strong>+91 9030696181</strong></div><div class="contact-block"><span>Location</span><strong>Bengaluru, India</strong></div></section>
+    <section class="card content-card"><h2 class="section-title">Send a Message</h2>
+      <form id="contactForm" novalidate>
+        <label for="name">Full name</label><input id="name" name="name" type="text" placeholder="Enter your name" required>
+        <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="name@example.com" required>
+        <label for="subject">Subject</label><input id="subject" name="subject" type="text" placeholder="Message subject" required>
+        <label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+        <button class="btn btn-primary" type="submit">Validate Message</button><p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+        <p class="form-note">Demo form: it validates input in your browser; it does not send or store messages.</p>
+      </form>
+    </section>
+  </div>
+</main>
+<footer class="footer"><div class="container">© <span class="year"></span> M.H.Shreyas. All rights reserved.</div></footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="js/script.js"></script>
+</body></html>
